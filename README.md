@@ -68,9 +68,15 @@ so overlapping traces bloom like a long film exposure of a CRT.
 - Tabs are toggles — open any number of pedals at once; they stack and scroll
 - 1–5 oscillators (`+` tab adds, `×` in the pedal header removes)
 - Per-oscillator waveform selector (sin / tri / saw / sqr)
+- **Audio** pedal — the figure as sound: the same waveform sum traced at
+  audio rate, x into the left ear, y into the right (XY oscilloscope
+  music), with pitch and volume knobs
+- **Rec** — records the canvas (plus audio when on) to a video file
+- **Auto** — random automation: parameters glide to new targets every few
+  seconds and the knobs visibly turn on their own
 - Phosphor color wheel (hue/saturation disc + lightness + hex)
 - Presets (Default, Laposky, Ribbon, Star web, Knot, Squares, Pulse, Random)
-- Pause / clear / export PNG in the top bar
+- Pause / clear / rec / auto / export in the top bar
 - Responsive: dock floats right on desktop, bottom sheet on mobile
   (the figure re-centers in the visible area either way)
 

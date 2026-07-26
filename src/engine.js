@@ -112,10 +112,13 @@
     return a || 1;
   }
 
-  /** Reduced frequency ratio of an oscillator, e.g. {a:6,b:8} -> "3:4". */
+  /** Reduced frequency ratio of an oscillator, e.g. {a:6,b:8} -> "3:4".
+   *  Frequencies are rounded first: automation glides pass through
+   *  non-integer values, and gcd on floats is garbage. */
   function ratio(o) {
-    var g = gcd(o.a, o.b);
-    return (o.a / g) + ':' + (o.b / g);
+    var a = Math.max(1, Math.round(o.a)), b = Math.max(1, Math.round(o.b));
+    var g = gcd(a, b);
+    return (a / g) + ':' + (b / g);
   }
 
   global.OscEngine = {

@@ -376,3 +376,6 @@ html, body {
   #title { top: 16px; left: 16px; }
   #readout { display: none; }
 }
+
+/* active-state top buttons (rec / auto) */
+.tbtn.on { color: var(--accent); border-color: var(--accent); }
